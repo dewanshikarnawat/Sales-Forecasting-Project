@@ -1,8 +1,18 @@
 # 📊 Sales Forecasting & Demand Intelligence System
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sales-forecasting-dewanshi.streamlit.app/)
+
 An end-to-end **Sales Forecasting and Demand Intelligence System** built on the Superstore retail dataset, combining time-series forecasting, anomaly detection, and product demand segmentation — all delivered through an interactive **Streamlit dashboard**.
 
 This project was developed as part of a data analytics/data science internship, covering the complete workflow from raw data exploration to a deployed, business-ready decision-support tool.
+
+### 🔗 Live Demo
+
+**The dashboard is live and deployed on Streamlit Community Cloud:**
+
+## 👉 [https://sales-forecasting-dewanshi.streamlit.app/](https://sales-forecasting-dewanshi.streamlit.app/)
+
+No installation needed — click the link above to explore the Sales Overview, Forecast Explorer, Anomaly Report, and Product Demand Segments pages directly in your browser.
 
 ---
 
@@ -131,7 +141,17 @@ pip install -r requirements.txt
 
 ---
 
-## 🌐 Deployment — Running the Dashboard Locally
+## 🌐 Deployment
+
+### ☁️ Option 1: Use the Hosted App (Recommended)
+
+The dashboard is deployed on **Streamlit Community Cloud** and is publicly accessible — no setup required:
+
+**🔗 [https://sales-forecasting-dewanshi.streamlit.app/](https://sales-forecasting-dewanshi.streamlit.app/)**
+
+Simply open the link in any browser to explore all four dashboard pages live. Anyone with the link can view and interact with it.
+
+### 💻 Option 2: Run the Dashboard Locally
 
 The dashboard runs on **Streamlit's local development server**. Once dependencies are installed, launch it with:
 
